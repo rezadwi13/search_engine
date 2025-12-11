@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.env
+
+# VS Code
+.vscode/
+
+# Search Engine Data (Optional: exclude sample data if you want, but usually keep it)
+# backend/data/

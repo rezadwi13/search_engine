@@ -1,0 +1,98 @@
+[
+  {
+    "id": "1",
+    "title": "Introduction to Python Programming",
+    "content": "Python is a high-level, interpreted programming language known for its readability and versatility. It's widely used in web development, data analysis, artificial intelligence, and automation. Python's syntax allows programmers to express concepts in fewer lines of code than languages like C++ or Java.",
+    "url": "https://www.python.org/"
+  },
+  {
+    "id": "2",
+    "title": "Web Development with JavaScript",
+    "content": "JavaScript is the programming language of the web, enabling interactive web pages and web applications. Modern JavaScript frameworks like React, Angular, and Vue.js have revolutionized frontend development, while Node.js allows JavaScript to be used for server-side programming.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+  },
+  {
+    "id": "3",
+    "title": "Data Structures and Algorithms",
+    "content": "Data structures are ways to store and organize data in a computer so that it can be used efficiently. Common data structures include arrays, linked lists, stacks, queues, trees, and graphs. Algorithms are step-by-step procedures for calculations, data processing, and automated reasoning.",
+    "url": "https://en.wikipedia.org/wiki/Data_structure"
+  },
+  {
+    "id": "4",
+    "title": "Database Management with SQL",
+    "content": "SQL (Structured Query Language) is a standard language for managing and manipulating relational databases. It's used for querying, updating, and managing data in database systems like MySQL, PostgreSQL, and SQLite. Understanding SQL is crucial for backend development and data analysis.",
+    "url": "https://en.wikipedia.org/wiki/SQL"
+  },
+  {
+    "id": "5",
+    "title": "Version Control with Git",
+    "content": "Git is a distributed version control system that helps track changes in source code during software development. It enables multiple developers to work on the same codebase simultaneously. Platforms like GitHub and GitLab provide hosting for software development using Git.",
+    "url": "https://git-scm.com/"
+  },
+  {
+    "id": "6",
+    "title": "Object-Oriented Programming Concepts",
+    "content": "Object-Oriented Programming (OOP) is a programming paradigm based on the concept of 'objects', which can contain data and code. The four main principles of OOP are encapsulation, abstraction, inheritance, and polymorphism. These concepts are fundamental in languages like Java, C++, and Python.",
+    "url": "https://en.wikipedia.org/wiki/Object-oriented_programming"
+  },
+  {
+    "id": "7",
+    "title": "RESTful API Development",
+    "content": "REST (Representational State Transfer) is an architectural style for designing networked applications. RESTful APIs use HTTP requests to perform CRUD (Create, Read, Update, Delete) operations. They are stateless, cacheable, and have a uniform interface, making them ideal for web services.",
+    "url": "https://restfulapi.net/"
+  },
+  {
+    "id": "16",
+    "title": "Computer Vision",
+    "content": "Computer vision is an interdisciplinary scientific field that deals with how computers can gain high-level understanding from digital images or videos. From the perspective of engineering, it seeks to understand and automate tasks that the human visual system can do.",
+    "url": "https://en.wikipedia.org/wiki/Computer_vision"
+  },
+  {
+    "id": "8",
+    "title": "Machine Learning and AI Programming",
+    "content": "Machine learning is a field of artificial intelligence that uses statistical techniques to give computer systems the ability to learn from data. Python libraries like TensorFlow, PyTorch, and scikit-learn provide tools for implementing machine learning algorithms and building AI applications.",
+    "url": "https://en.wikipedia.org/wiki/Machine_learning"
+  },
+  {
+    "id": "9",
+    "title": "Panduan Belajar Pemrograman untuk Pemula",
+    "content": "Belajar pemrograman dimulai dengan memahami dasar-dasar logika dan algoritma. Mulailah dengan bahasa pemrograman yang ramah pemula seperti Python. Sumber belajar yang direkomendasikan termasuk kursus online, tutorial interaktif, dan praktik langsung dengan proyek kecil.",
+    "url": "https://www.dicoding.com/blog/belajar-pemrograman-untuk-pemula/"
+  },
+  {
+    "id": "10",
+    "title": "Tips Menyelesaikan Tugas Pemrograman",
+    "content": "1. Pahami soal dengan baik sebelum mulai coding\n2. Break down masalah menjadi bagian-bagian kecil\n3. Gunakan pseudocode untuk merencanakan solusi\n4. Debug dengan sabar dan sistematis\n5. Manfaatkan sumber daya online seperti Stack Overflow dan dokumentasi resmi",
+    "url": "https://www.geeksforgeeks.org/problem-solving-techniques-in-programming/"
+  },
+  {
+    "id": "11",
+    "title": "Daftar Sumber Belajar Gratis untuk Mahasiswa TI",
+    "content": "1. freeCodeCamp - Kursus pemrograman gratis\n2. Codecademy (versi gratis)\n3. W3Schools - Referensi web development\n4. GitHub Education - Tools dan sumber daya untuk mahasiswa\n5. CS50 - Kursus ilmu komputer Harvard yang gratis",
+    "url": "https://www.freecodecamp.org/"
+  },
+  {
+    "id": "12",
+    "title": "Membangun Portofolio untuk Fresh Graduate IT",
+    "content": "Portofolio yang baik harus mencakup:\n- Proyek pribadi yang menunjukkan kemampuan teknis\n- Kontribusi open source\n- Sertifikasi relevan\n- Deskripsi jelas tentang peran dan teknologi yang digunakan\n- Link ke repositori GitHub yang terorganisir dengan baik",
+    "url": "https://github.com/"
+  },
+  {
+    "id": "13",
+    "title": "Teknik Debugging yang Efektif",
+    "content": "1. Gunakan print statement atau debugger untuk melacak alur program\n2. Baca pesan error dengan seksama\n3. Cari solusi di dokumentasi resmi atau Stack Overflow\n4. Gunakan version control untuk melacak perubahan\n5. Istirahat sejenak jika sudah mentok, seringkali solusi datang saat pikiran fresh",
+    "url": "https://en.wikipedia.org/wiki/Debugging"
+  },
+  {
+    "id": "14",
+    "title": "Mengoptimalkan Kinerja Aplikasi Web",
+    "content": "Teknik optimasi performa web:\n- Gunakan caching yang tepat\n- Optimalkan gambar dan aset statis\n- Minimalkan permintaan HTTP\n- Gunakan lazy loading untuk konten yang berat\n- Optimalkan kode JavaScript dan CSS",
+    "url": "https://web.dev/learn/performance/"
+  },
+  {
+    "id": "15",
+    "title": "Best Practices dalam Pengembangan Perangkat Lunak",
+    "content": "1. Tulis kode yang bersih dan mudah dibaca\n2. Gunakan version control dengan baik\n3. Tulis dokumentasi yang jelas\n4. Terapkan prinsip SOLID\n5. Lakukan testing secara berkala\n6. Gunakan code review\n7. Terus belajar dan mengikuti perkembangan teknologi",
+    "url": "https://en.wikipedia.org/wiki/Software_craftsmanship"
+  }
+]
